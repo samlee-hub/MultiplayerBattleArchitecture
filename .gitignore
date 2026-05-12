@@ -1,0 +1,34 @@
+.vs/
+.vscode/
+
+# Visual Studio / C++ build outputs
+Debug/
+Release/
+x64/
+x86/
+*.obj
+*.pdb
+*.idb
+*.ilk
+*.exe
+*.dll
+*.lib
+*.tlog
+*.log
+*.recipe
+*.VC.db
+*.suo
+*.user
+
+# Unreal Engine generated files
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+*.sln.DotSettings.user
+
+# Runtime data
+BattleState.txt
+users.txt
+records.txt
+
